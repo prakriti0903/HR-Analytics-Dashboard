@@ -5,34 +5,34 @@ This project focuses on analyzing employee data to understand workforce trends a
 
 Dashboard Preview
 
-!HR Analytics Dashboard
+HR Analytics Dashboard
 
 ## Key Performance Indicators
-Total Employees
-Employee Attrition Rate
-Attrition Count
-Average Employee Age
-Average Salary
+Total Employees,
+Employee Attrition Rate,
+Attrition Count,
+Average Employee Age,
+Average Salary,
 Average Years at Company
 
 ## Dashboard Analysis
-Attrition by Education
-Attrition by Age Group
-Attrition by Job Role
-Attrition by Salary
-Attrition by Years at Company
+Attrition by Education,
+Attrition by Age Group,
+Attrition by Job Role,
+Attrition by Salary,
+Attrition by Years at Company,
 Attrition by Department
 
 ## Tools & Technologies
-Microsoft Power BI
-Microsoft Excel
-Data Cleaning
-Data Visualization
+Microsoft Power BI,
+Microsoft Excel,
+Data Cleaning,
+Data Visualization,
 Data Analysis
 
 ## Files Included
-HR Analytics Dataset
-Power BI Dashboard (.pbix)
+HR Analytics Dataset,
+Power BI Dashboard (.pbix),
 Dashboard Screenshot
 
 ## Objective
